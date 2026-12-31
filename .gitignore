@@ -10,3 +10,24 @@ runs/tmp/*/_work/
 *.bak
 .venv-analysis/
 runs/main1/proxy-*/
+
+# Secrets: never commit
+.env
+.env.*
+!.env*.example
+!.env*.sample
+!.env*.template
+.dev.vars*
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+*.jks
+*.keystore
+*service-account*.json
+*service_account*.json
+*serviceaccount*.json
+*serviceAccount*.json
+credentials*.json
+client_secret*.json
