@@ -79,7 +79,7 @@
    "t_s": 31.0843,
    "duration_ms": 3.1,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click (recursive=False)\\n.editorconfig (217 B)\\n.gitignore (157 B)\\n.pre-commit-config.y"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click (recursive=False)\\n.editorconfig (217 B)\\n.gitignore (157 B)\\n.pre-commit-config.y"
   },
   {
    "tool": "list_files",
@@ -92,7 +92,7 @@
    "t_s": 33.2497,
    "duration_ms": 3.5,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click (recursive=False)\\n__init__.py (3.1 KB)\\n_compat.py (18.3 KB)\\n_termui_i"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click (recursive=False)\\n__init__.py (3.1 KB)\\n_compat.py (18.3 KB)\\n_termui_i"
   },
   {
    "tool": "read_file",
@@ -118,7 +118,7 @@
    "t_s": 102.4549,
    "duration_ms": 38.9,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', line_number=56, line_content='def make_default_short_help(h"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', line_number=56, line_content='def make_default_short_help(h"
   },
   {
    "tool": "read_file",
@@ -144,7 +144,7 @@
    "t_s": 107.9351,
    "duration_ms": 42.0,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', line_number=128, line_content='class MissingParameter("
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', line_number=128, line_content='class MissingParameter("
   }
  ],
  "runs": [

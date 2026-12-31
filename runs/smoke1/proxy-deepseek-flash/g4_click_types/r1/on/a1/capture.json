@@ -118,7 +118,7 @@
    "t_s": 1.1549,
    "duration_ms": 23.2,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click (recursive=False)\\n__init__.py (3.1 KB)\\n_co"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click (recursive=False)\\n__init__.py (3.1 KB)\\n_co"
   },
   {
    "tool": "run_code",
@@ -131,7 +131,7 @@
    "t_s": 1.6174,
    "duration_ms": 2.7,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'content': 'DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click (recursive=False"
+   "result_head": "ToolReturn(return_value={'content': 'DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click (recursive=False"
   },
   {
    "tool": "run_code",
@@ -175,7 +175,7 @@
    "t_s": 1.706,
    "duration_ms": 26.6,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/_winconsole.py', line_number=65, line_cont"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/_winconsole.py', line_number=65, line_cont"
   },
   {
    "tool": "run_code",
@@ -183,7 +183,7 @@
    "t_s": 1.7072,
    "duration_ms": 50.8,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'matches': [{'file_path': '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/_winconsole.py', 'li"
+   "result_head": "ToolReturn(return_value={'matches': [{'file_path': '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/_winconsole.py', 'li"
   },
   {
    "tool": "run_code",
@@ -201,7 +201,7 @@
    "t_s": 1.7097,
    "duration_ms": 0.8,
    "error_like": true,
-   "result_head": "matches=[] error=\"Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py' is not a directory\" truncated=False"
+   "result_head": "matches=[] error=\"Error: '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py' is not a directory\" truncated=False"
   },
   {
    "tool": "run_code",
@@ -209,7 +209,7 @@
    "t_s": 1.71,
    "duration_ms": 2.2,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'matches': [], 'error': \"Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py' is n"
+   "result_head": "ToolReturn(return_value={'matches': [], 'error': \"Error: '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py' is n"
   },
   {
    "tool": "read_file",
@@ -248,7 +248,7 @@
    "t_s": 4.3934,
    "duration_ms": 1.5,
    "error_like": true,
-   "result_head": "{'error': 'Runtime error:\\nTraceback (most recent call last):\\n  File \"<python-input-7>\", line 1, in <module>\\n    p = pathlib.Path(\"/Users/tinyr/rig/work/cp-sp"
+   "result_head": "{'error': 'Runtime error:\\nTraceback (most recent call last):\\n  File \"<python-input-7>\", line 1, in <module>\\n    p = pathlib.Path(\"/Users/user/rig/work/cp-sp"
   },
   {
    "tool": "run_code",

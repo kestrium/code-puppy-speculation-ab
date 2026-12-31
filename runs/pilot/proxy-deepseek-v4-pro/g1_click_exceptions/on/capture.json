@@ -109,7 +109,7 @@
    "t_s": 2.2704,
    "duration_ms": 3.0,
    "error_like": false,
-   "result_head": "ToolReturn(return_value=[\"PurePosixPath('/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/CODE_OF_CONDUCT.md')\", \"PurePosixPath('/Users/tinyr/rig/work/cp-spec-"
+   "result_head": "ToolReturn(return_value=[\"PurePosixPath('/Users/user/rig/work/cp-spec-ab/runs/repos/click/CODE_OF_CONDUCT.md')\", \"PurePosixPath('/Users/user/rig/work/cp-spec-"
   },
   {
    "tool": "run_code",
@@ -135,7 +135,7 @@
    "t_s": 5.6498,
    "duration_ms": 40.0,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src (recursive=True)\\nclick/\\n  __init__.py (3.1 KB)\\n  _compat.py (18.3 KB)\\n  _t"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click/src (recursive=True)\\nclick/\\n  __init__.py (3.1 KB)\\n  _compat.py (18.3 KB)\\n  _t"
   },
   {
    "tool": "run_code",
@@ -148,7 +148,7 @@
    "t_s": 5.7322,
    "duration_ms": 1.0,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': 'DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src (recursive=True)\\nclick/\\n  __init__.py (3.1 KB)\\n "
+   "result_head": "ToolReturn(return_value={'output': 'DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click/src (recursive=True)\\nclick/\\n  __init__.py (3.1 KB)\\n "
   },
   {
    "tool": "read_file",
@@ -213,7 +213,7 @@
    "t_s": 11.8947,
    "duration_ms": 39.6,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', line_number=56, line_content='def make_default_short_help(h"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', line_number=56, line_content='def make_default_short_help(h"
   },
   {
    "tool": "run_code",
@@ -226,7 +226,7 @@
    "t_s": 11.9651,
    "duration_ms": 0.9,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', 'line_number': 56, 'line_"
+   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', 'line_number': 56, 'line_"
   },
   {
    "tool": "grep",
@@ -239,7 +239,7 @@
    "t_s": 14.5021,
    "duration_ms": 41.6,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', line_number=128, line_content='class MissingParameter("
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', line_number=128, line_content='class MissingParameter("
   },
   {
    "tool": "run_code",
@@ -252,7 +252,7 @@
    "t_s": 14.5613,
    "duration_ms": 1.0,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': \"[{'file_path': '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', 'line_number': 128, 'line_conten"
+   "result_head": "ToolReturn(return_value={'output': \"[{'file_path': '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', 'line_number': 128, 'line_conten"
   },
   {
    "tool": "read_file",

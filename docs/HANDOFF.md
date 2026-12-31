@@ -93,7 +93,7 @@
   `ioreg AppleClamshellState = Yes`), batch relaunched; it resumes when the lid opens.
 
 - LEAK found in smoke1: c3_click_short_help/on (flash) walked up from its cwd inside the repo
-  (`find /Users/tinyr/rig/work/cp-spec-ab -maxdepth 3`), then `cat` the task's
+  (`find /Users/user/rig/work/cp-spec-ab -maxdepth 3`), then `cat` the task's
   reference.patch and hidden test (329 s, $0.048). Fix: per-run HOME + working copy now live in
   `$TMPDIR/pupbench/<batch>/<model>/` (outside the project, path does not name the experiment),
   and any run whose transcript/stdout mentions task-suite files is invalid (`leak`) and retried.

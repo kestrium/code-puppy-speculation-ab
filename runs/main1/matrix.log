@@ -433,7 +433,7 @@
 2026-10-10T22:39:26 orphan finalized: runs/main1/proxy-deepseek-v4-pro/r3_rich_loop/r3/plain/a1
 2026-10-10T22:39:26 orphan finalized: runs/main1/proxy-deepseek-v4-pro/r4_rich_progress/r1/off/a1
 2026-10-10T22:39:26 orphan finalized: runs/main1/proxy-deepseek-v4-pro/r4_rich_progress/r1/on/a1
-2026-10-10T22:39:26 torn partial.json skipped (cell will re-run): /home/tinyr/rig/work/cp-spec-ab/runs/main1/proxy-deepseek-v4-pro/r4_rich_progress/r1/plain/a1
+2026-10-10T22:39:26 torn partial.json skipped (cell will re-run): /home/user/rig/work/cp-spec-ab/runs/main1/proxy-deepseek-v4-pro/r4_rich_progress/r1/plain/a1
 2026-10-10T22:39:26 orphan finalized: runs/main1/proxy-zai-g47/f1_invkit_total_value/r3/off/a1
 2026-10-10T22:39:26 orphan finalized: runs/main1/proxy-zai-g47/r2_rich_console/r2/on/a1
 2026-10-10T22:39:26 batch main1: 180 blocks x 3 arms, 322 records present, seed 20261010, allow_battery=False

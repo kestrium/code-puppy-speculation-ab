@@ -120,7 +120,7 @@
    "t_s": 2.5471,
    "duration_ms": 33.6,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', line_number=168, line_content='msg_extra = self.param."
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', line_number=168, line_content='msg_extra = self.param."
   },
   {
    "tool": "run_code",
@@ -146,7 +146,7 @@
    "t_s": 2.5891,
    "duration_ms": 25.8,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/CHANGES.rst', line_number=461, line_content='-   Fix a bug of ``click.utils.make"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/CHANGES.rst', line_number=461, line_content='-   Fix a bug of ``click.utils.make"
   },
   {
    "tool": "run_code",
@@ -172,7 +172,7 @@
    "t_s": 4.4928,
    "duration_ms": 27.6,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click (recursive=True)\\nCHANGES.rst (45.7 KB)\\nCODE_OF_CONDUCT.md (3.3 KB)\\nCONTRIBUTING"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click (recursive=True)\\nCHANGES.rst (45.7 KB)\\nCODE_OF_CONDUCT.md (3.3 KB)\\nCONTRIBUTING"
   },
   {
    "tool": "run_code",
@@ -198,7 +198,7 @@
    "t_s": 5.814,
    "duration_ms": 18.2,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click (recursive=True)\\nCHANGES.rst (45.7 KB)\\nCODE_OF_CONDUCT.md (3.3 KB)\\nCONTRIBUTING"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click (recursive=True)\\nCHANGES.rst (45.7 KB)\\nCODE_OF_CONDUCT.md (3.3 KB)\\nCONTRIBUTING"
   },
   {
    "tool": "run_code",
@@ -206,7 +206,7 @@
    "t_s": 5.8147,
    "duration_ms": 33.4,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': \"{'content': 'DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click (recursive=True)\\\\nCHANGES.rst (45.7 KB)\\\\"
+   "result_head": "ToolReturn(return_value={'output': \"{'content': 'DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click (recursive=True)\\\\nCHANGES.rst (45.7 KB)\\\\"
   },
   {
    "tool": "run_code",
@@ -302,7 +302,7 @@
    "t_s": 21.699,
    "duration_ms": 34.8,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', line_number=56, line_content='def make_default_short_help(h"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', line_number=56, line_content='def make_default_short_help(h"
   },
   {
    "tool": "run_code",
@@ -310,7 +310,7 @@
    "t_s": 21.6999,
    "duration_ms": 63.9,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', 'line_number': 56, 'line_"
+   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', 'line_number': 56, 'line_"
   },
   {
    "tool": "run_code",
@@ -328,7 +328,7 @@
    "t_s": 21.7436,
    "duration_ms": 22.9,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/__init__.py', line_number=33, line_content='from .exceptions import Mi"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/__init__.py', line_number=33, line_content='from .exceptions import Mi"
   },
   {
    "tool": "run_code",
@@ -336,7 +336,7 @@
    "t_s": 21.7443,
    "duration_ms": 43.8,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/__init__.py', 'line_number': 33, 'li"
+   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/__init__.py', 'line_number': 33, 'li"
   },
   {
    "tool": "run_code",

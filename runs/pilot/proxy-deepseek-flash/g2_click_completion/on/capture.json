@@ -345,7 +345,7 @@
    "t_s": 16.9371,
    "duration_ms": 36.3,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/docs/shell-completion.rst', line_number=6, line_content='Click provides tab comp"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/docs/shell-completion.rst', line_number=6, line_content='Click provides tab comp"
   },
   {
    "tool": "run_code",
@@ -358,7 +358,7 @@
    "t_s": 17.0402,
    "duration_ms": 1.0,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/docs/shell-completion.rst 6 Click provides tab completion support for Bash"
+   "result_head": "ToolReturn(return_value={'output': '/Users/user/rig/work/cp-spec-ab/runs/repos/click/docs/shell-completion.rst 6 Click provides tab completion support for Bash"
   }
  ],
  "runs": [

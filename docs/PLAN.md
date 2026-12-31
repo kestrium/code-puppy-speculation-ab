@@ -1,6 +1,6 @@
 # Experiment 1: does code-puppy's speculative code mode make agents faster, and at what cost?
 
-Owner: maverick-jackson. Manager: Claude (orchestrator). Status: design, pre-registration draft.
+Owner: maverick-jackson. Status: design, pre-registration draft.
 Nothing in this repo is published or posted until the owner approves the exact package.
 
 ## Why this, why now
@@ -54,13 +54,13 @@ Nothing in this repo is published or posted until the owner approves the exact p
 - Every number in the write-up must be traceable to a raw run record (JSONL) and reproducible by
   a script in this repo. Graders are spot-checked by hand on a random sample.
 
-## Phases (each run by a single-pass agent; manager verifies between phases)
+## Phases (run in order, with verification between phases)
 
 1. Feasibility spike: toggle headless, confirm speculation engages with our models, capture
    counters, measure timing, pick task source, 1 pilot pair per model. Output FEASIBILITY.md.
 2. Harness + task suite + graders, with tests. Pilot (~2 reps) to estimate variance and cost.
 3. Freeze design (this file, section "Frozen design"), then main run.
-4. Analysis + charts + independent audit agent re-derives every number from raw data.
+4. Analysis + charts + a separate audit re-derives every number from raw data.
 5. Package: README, report, charts, raw data, Discord message drafts. Owner approval gate.
 
 ## Budget guard

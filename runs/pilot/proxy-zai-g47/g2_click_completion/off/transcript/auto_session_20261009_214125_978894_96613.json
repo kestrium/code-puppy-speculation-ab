@@ -87,7 +87,7 @@
         {
           "tool_name": "list_files",
           "content": {
-            "content": "DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click (recursive=False)\n.editorconfig (217 B)\n.gitignore (157 B)\n.pre-commit-config.yaml (824 B)\n.readthedocs.yaml (209 B)\nCHANGES.rst (45.7 KB)\nCODE_OF_CONDUCT.md (3.3 KB)\nCONTRIBUTING.rst (6.4 KB)\nLICENSE.rst (1.4 KB)\nMANIFEST.in (181 B)\nREADME.rst (1.9 KB)\nartwork/\ndocs/\nexamples/\nrequirements/\nsetup.cfg (2.5 KB)\nsetup.py (191 B)\nsrc/\ntests/\ntox.ini (614 B)\n\nSummary: 6 directories, 13 files (63.6 KB total)",
+            "content": "DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click (recursive=False)\n.editorconfig (217 B)\n.gitignore (157 B)\n.pre-commit-config.yaml (824 B)\n.readthedocs.yaml (209 B)\nCHANGES.rst (45.7 KB)\nCODE_OF_CONDUCT.md (3.3 KB)\nCONTRIBUTING.rst (6.4 KB)\nLICENSE.rst (1.4 KB)\nMANIFEST.in (181 B)\nREADME.rst (1.9 KB)\nartwork/\ndocs/\nexamples/\nrequirements/\nsetup.cfg (2.5 KB)\nsetup.py (191 B)\nsrc/\ntests/\ntox.ini (614 B)\n\nSummary: 6 directories, 13 files (63.6 KB total)",
             "error": null
           },
           "tool_call_id": "call_55cfd09495f649c089adce5c",
@@ -189,13 +189,13 @@
           "content": {
             "matches": [
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 99,
                 "line_content": "%(complete_var)s=bash_complete $1)",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 309,
                 "line_content": "[\"bash\", \"-c\", 'echo \"${BASH_VERSION}\"'], stdout=subprocess.PIPE",
                 "is_context": false
@@ -216,163 +216,163 @@
           "content": {
             "matches": [
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 24,
                 "line_content": "\"\"\"Perform shell completion for the given CLI program.",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 66,
                 "line_content": ":param type: Tells the shell script to provide special completion",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 193,
                 "line_content": "\"\"\"Base class for providing shell completion support. A subclass for",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 206,
                 "line_content": "\"\"\"Name to register the shell as with :func:`add_completion_class`.",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 230,
                 "line_content": "\"\"\"The name of the shell function defined by the completion",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 249,
                 "line_content": "\"\"\"Produce the shell script that defines the completion",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 326,
                 "line_content": "_(\"Couldn't detect Bash version, shell completion is not supported.\"),",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 411,
                 "line_content": "The name will be provided by the completion instruction environment",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 429,
                 "line_content": "provided by the completion instruction environment variable. If the",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
                 "line_number": 20,
                 "line_content": "from .shell_completion import CompletionItem",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
                 "line_number": 142,
                 "line_content": ":class:`~click.shell_completion.CompletionItem` objects for the",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
                 "line_number": 320,
                 "line_content": "from click.shell_completion import CompletionItem",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
                 "line_number": 747,
                 "line_content": "system to use the shell to provide file path completions.",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
                 "line_number": 755,
                 "line_content": "from click.shell_completion import CompletionItem",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
                 "line_number": 934,
                 "line_content": "system to use the shell to provide path completions for only",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
                 "line_number": 943,
                 "line_content": "from click.shell_completion import CompletionItem",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 42,
                 "line_content": "from .shell_completion import CompletionItem",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 972,
                 "line_content": "from click.shell_completion import CompletionItem",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1072,
                 "line_content": "# Process shell completion requests and exit early.",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1073,
                 "line_content": "self._main_shell_completion(extra, prog_name, complete_var)",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1123,
                 "line_content": "def _main_shell_completion(",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1129,
                 "line_content": "\"\"\"Check if the shell is asking for tab completion, process",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1150,
                 "line_content": "from .shell_completion import shell_complete",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1445,
                 "line_content": "from click.shell_completion import CompletionItem",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1771,
                 "line_content": "from click.shell_completion import CompletionItem",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 2051,
                 "line_content": "of :class:`~click.shell_completion.CompletionItem` or a list of",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 2440,
                 "line_content": "from click.shell_completion import CompletionItem",
                 "is_context": false
@@ -541,7 +541,7 @@
           "tool_name": "grep",
           "content": {
             "matches": [],
-            "error": "Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py' is not a directory",
+            "error": "Error: '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py' is not a directory",
             "truncated": false
           },
           "tool_call_id": "call_754e806cfae048e593f43ca1",
@@ -555,7 +555,7 @@
           "tool_name": "grep",
           "content": {
             "matches": [],
-            "error": "Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py' is not a directory",
+            "error": "Error: '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py' is not a directory",
             "truncated": false
           },
           "tool_call_id": "call_6dcc3dfabd8a483a9eaf60c5",
@@ -643,91 +643,91 @@
           "content": {
             "matches": [
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 242,
                 "line_content": ".. versionchanged:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 369,
                 "line_content": "#: .. versionadded:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/testing.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/testing.py",
                 "line_number": 230,
                 "line_content": ".. versionchanged:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/testing.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/testing.py",
                 "line_number": 383,
                 "line_content": ".. versionchanged:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/termui.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/termui.py",
                 "line_number": 127,
                 "line_content": ".. versionadded:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/termui.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/termui.py",
                 "line_number": 216,
                 "line_content": ".. versionadded:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/termui.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/termui.py",
                 "line_number": 407,
                 "line_content": ".. versionchanged:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/termui.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/termui.py",
                 "line_number": 761,
                 "line_content": ".. versionadded:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 92,
                 "line_content": "# Only Bash >= 4.4 has the nosort option.",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 320,
                 "line_content": "\" versions older than 4.4.\"",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py",
                 "line_number": 132,
                 "line_content": ".. versionadded:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py",
                 "line_number": 201,
                 "line_content": ".. versionadded:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py",
                 "line_number": 236,
                 "line_content": ".. versionadded:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py",
                 "line_number": 255,
                 "line_content": ".. versionchanged:: 4.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/types.py",
                 "line_number": 1069,
                 "line_content": "#: .. versionadded:: 4.0",
                 "is_context": false
@@ -748,151 +748,151 @@
           "content": {
             "matches": [
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 993,
                 "line_content": "complete_var: t.Optional[str] = None,",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1004,
                 "line_content": "complete_var: t.Optional[str] = None,",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1014,
                 "line_content": "complete_var: t.Optional[str] = None,",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1032,
                 "line_content": ":param complete_var: the environment variable that controls the",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1034,
                 "line_content": "``\"_<prog_name>_COMPLETE\"`` with prog_name in",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1073,
                 "line_content": "self._main_shell_completion(extra, prog_name, complete_var)",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1127,
                 "line_content": "complete_var: t.Optional[str] = None,",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1134,
                 "line_content": ":param complete_var: Name of the environment variable that holds",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1136,
                 "line_content": "``_{PROG_NAME}_COMPLETE``.",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1141,
                 "line_content": "if complete_var is None:",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1143,
                 "line_content": "complete_var = f\"_{complete_name}_COMPLETE\".upper()",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1145,
                 "line_content": "instruction = os.environ.get(complete_var)",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1152,
                 "line_content": "rv = shell_complete(self, ctx_args, prog_name, complete_var, instruction)",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 21,
                 "line_content": "complete_var: str,",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 30,
                 "line_content": ":param complete_var: Name of the environment variable that holds",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 32,
                 "line_content": ":param instruction: Value of ``complete_var`` with the completion",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 42,
                 "line_content": "comp = comp_cls(cli, ctx_args, prog_name, complete_var)",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 99,
                 "line_content": "%(complete_var)s=bash_complete $1)",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 135,
                 "line_content": "%(complete_var)s=zsh_complete %(prog_name)s)}\")",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 171,
                 "line_content": "set -l response (env %(complete_var)s=fish_complete COMP_WORDS=(commandline -cp) \\",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 199,
                 "line_content": ":param complete_var: Name of the environment variable that holds",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 221,
                 "line_content": "complete_var: str,",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 226,
                 "line_content": "self.complete_var = complete_var",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 239,
                 "line_content": "By default this provides ``complete_func``, ``complete_var``,",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py",
                 "line_number": 244,
                 "line_content": "\"complete_var\": self.complete_var,",
                 "is_context": false

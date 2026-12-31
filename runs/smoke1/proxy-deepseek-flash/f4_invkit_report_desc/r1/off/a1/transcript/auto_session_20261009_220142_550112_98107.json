@@ -83,7 +83,7 @@
         {
           "tool_name": "list_files",
           "content": {
-            "content": "DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit (recursive=True)\n__init__.py (270 B)\ncli.py (870 B)\nmodels.py (544 B)\nparsing.py (1.4 KB)\npricing.py (1.3 KB)\nreport.py (1.1 KB)\nstore.py (1.5 KB)\n\nSummary: 0 directories, 7 files (7.0 KB total)",
+            "content": "DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit (recursive=True)\n__init__.py (270 B)\ncli.py (870 B)\nmodels.py (544 B)\nparsing.py (1.4 KB)\npricing.py (1.3 KB)\nreport.py (1.1 KB)\nstore.py (1.5 KB)\n\nSummary: 0 directories, 7 files (7.0 KB total)",
             "error": null
           },
           "tool_call_id": "call_00_PXrg4sE3PRep0xgmv0kT6830",
@@ -96,7 +96,7 @@
         {
           "tool_name": "list_files",
           "content": {
-            "content": "DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit (recursive=False)\nREADME.md (190 B)\ninvkit/\ntests/\n\nSummary: 2 directories, 1 files (190 B total)",
+            "content": "DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit (recursive=False)\nREADME.md (190 B)\ninvkit/\ntests/\n\nSummary: 2 directories, 1 files (190 B total)",
             "error": null
           },
           "tool_call_id": "call_01_jtJpAx2w9FFLiFsrDnQn9268",
@@ -316,7 +316,7 @@
         {
           "tool_name": "list_files",
           "content": {
-            "content": "DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/tests (recursive=True)\ntest_basic.py (1016 B)\n\nSummary: 0 directories, 1 files (1016 B total)",
+            "content": "DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/tests (recursive=True)\ntest_basic.py (1016 B)\n\nSummary: 0 directories, 1 files (1016 B total)",
             "error": null
           },
           "tool_call_id": "call_00_26ZnDKJ7OmVED04WOnY86816",
@@ -479,7 +479,7 @@
           "tool_name": "replace_in_file",
           "content": {
             "success": true,
-            "path": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/report.py",
+            "path": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/report.py",
             "message": "Replacements applied.",
             "changed": true,
             "__SYS_TIMESTAMP__": "2026-10-09T22:01:50-04:00"
@@ -495,7 +495,7 @@
           "tool_name": "replace_in_file",
           "content": {
             "success": true,
-            "path": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/cli.py",
+            "path": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/cli.py",
             "message": "Replacements applied.",
             "changed": true
           },

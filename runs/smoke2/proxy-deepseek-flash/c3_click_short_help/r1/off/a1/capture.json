@@ -241,7 +241,7 @@
    "t_s": 20.5895,
    "duration_ms": 750.0,
    "error_like": false,
-   "result_head": "success=True command='python -m pip install -e . -q 2>&1 | tail -3; PYTHONPATH=src python -m pytest tests/ -q 2>&1 | tail -25' error='' stdout='/Users/tinyr/rig"
+   "result_head": "success=True command='python -m pip install -e . -q 2>&1 | tail -3; PYTHONPATH=src python -m pytest tests/ -q 2>&1 | tail -25' error='' stdout='/Users/user/rig"
   },
   {
    "tool": "read_file",

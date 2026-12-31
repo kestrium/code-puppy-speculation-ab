@@ -1404,7 +1404,7 @@
         {
           "tool_name": "run_code",
           "content": {
-            "output": "/Users/tinyr/rig/work/cp-spec-ab/.venv/bin/python: No module named pip \nImportError while loading conftest '/private/var/folders/g9/9ks853wj0p3gsrlj5xcw9c7r0000gn/T/pupbench/smoke2/proxy-deepseek-flash/work/click/tests/conftest.py'.\ntests/conftest.py:3: in <module>\n    from click.testing import CliRunner\nE   ModuleNotFoundError: No module named 'click' \n"
+            "output": "/Users/user/rig/work/cp-spec-ab/.venv/bin/python: No module named pip \nImportError while loading conftest '/private/var/folders/g9/9ks853wj0p3gsrlj5xcw9c7r0000gn/T/pupbench/smoke2/proxy-deepseek-flash/work/click/tests/conftest.py'.\ntests/conftest.py:3: in <module>\n    from click.testing import CliRunner\nE   ModuleNotFoundError: No module named 'click' \n"
           },
           "tool_call_id": "call_00_yPX0mB40a7OXHgIILMz50899",
           "tool_kind": null,
@@ -1449,7 +1449,7 @@
                   "success": true,
                   "command": "python -m pip install -e . -q 2>&1 | tail -5",
                   "error": "",
-                  "stdout": "/Users/tinyr/rig/work/cp-spec-ab/.venv/bin/python: No module named pip",
+                  "stdout": "/Users/user/rig/work/cp-spec-ab/.venv/bin/python: No module named pip",
                   "stderr": "",
                   "exit_code": 0,
                   "execution_time": 0.1022348403930664,

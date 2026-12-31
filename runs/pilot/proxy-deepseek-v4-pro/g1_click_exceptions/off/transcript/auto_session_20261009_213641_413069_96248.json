@@ -89,37 +89,37 @@
           "content": {
             "matches": [
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py",
                 "line_number": 56,
                 "line_content": "def make_default_short_help(help: str, max_length: int = 45) -> str:",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 36,
                 "line_content": "from .utils import make_default_short_help",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 1335,
                 "line_content": "text = make_default_short_help(self.help, limit)",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/CHANGES.rst",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/CHANGES.rst",
                 "line_number": 461,
                 "line_content": "-   Fix a bug of ``click.utils.make_default_short_help`` for which the",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/tests/test_utils.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/tests/test_utils.py",
                 "line_number": 500,
                 "line_content": "def test_make_default_short_help(value, max_length, alter, expect):",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/tests/test_utils.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/tests/test_utils.py",
                 "line_number": 506,
                 "line_content": "out = click.utils.make_default_short_help(value, max_length)",
                 "is_context": false
@@ -140,49 +140,49 @@
           "content": {
             "matches": [
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py",
                 "line_number": 128,
                 "line_content": "class MissingParameter(BadParameter):",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/__init__.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/__init__.py",
                 "line_number": 33,
                 "line_content": "from .exceptions import MissingParameter as MissingParameter",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 21,
                 "line_content": "from .exceptions import MissingParameter",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py",
                 "line_number": 2359,
                 "line_content": "raise MissingParameter(ctx=ctx, param=self)",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/CHANGES.rst",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/CHANGES.rst",
                 "line_number": 533,
                 "line_content": "-   ``MissingParameter`` exceptions are printable in the Python",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/CHANGES.rst",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/CHANGES.rst",
                 "line_number": 777,
                 "line_content": "-   Fix ``MissingParameter`` not working without parameters passed.",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/tests/test_arguments.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/tests/test_arguments.py",
                 "line_number": 248,
                 "line_content": "with pytest.raises(click.MissingParameter) as excinfo:",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/tests/test_options.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/repos/click/tests/test_options.py",
                 "line_number": 500,
                 "line_content": "with pytest.raises(click.MissingParameter) as excinfo:",
                 "is_context": false
@@ -219,7 +219,7 @@
         },
         {
           "tool_name": "read_file",
-          "args": "{\"file_path\": \"/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py\", \"start_line\": 1, \"num_lines\": 160}",
+          "args": "{\"file_path\": \"/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py\", \"start_line\": 1, \"num_lines\": 160}",
           "tool_call_id": "call_00_rZbVsFcf0hdtbJhj3Qxs3833",
           "tool_kind": null,
           "id": null,
@@ -296,7 +296,7 @@
         },
         {
           "tool_name": "read_file",
-          "args": "{\"file_path\": \"/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py\", \"start_line\": 2345, \"num_lines\": 20}",
+          "args": "{\"file_path\": \"/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py\", \"start_line\": 2345, \"num_lines\": 20}",
           "tool_call_id": "call_00_1ulHiB7pYZLbCY57ttBV9121",
           "tool_kind": null,
           "id": null,

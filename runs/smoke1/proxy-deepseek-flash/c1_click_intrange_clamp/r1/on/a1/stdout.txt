@@ -82,7 +82,7 @@ contains it. That's a red flag: my earlier [2mread_file[22m may have
 hallucinated/returned content inconsistent with disk. Let me read the raw bytes
 directly with pathlib to get ground truth.
 
-● run_code  code="from pathlib import Path p = Path("/Users/tinyr/rig/work/cp-…
+● run_code  code="from pathlib import Path p = Path("/Users/user/rig/work/cp-…
 
 
 OK so the file [3mdoes[23m contain [2mbound + dir[22m — my grep call must have silently
@@ -187,7 +187,7 @@ override and base signature for a subtle mismatch that could still produce wrong
 results for a case the tests don't cover — e.g. the [2mIntRange._clamp[22m positional
 signature vs. the base, or [2mdir[22m semantics.
 
-● run_code  code="from pathlib import Path p = Path("/Users/tinyr/rig/work/cp-…
+● run_code  code="from pathlib import Path p = Path("/Users/user/rig/work/cp-…
 
 
 Now I see the whole picture clearly, and the code is logically correct — [1m[38;2;192;202;245mbut it[0m

@@ -34,13 +34,13 @@ rejection.
 
 Now let me verify the behavior with a quick ad-hoc check (not a test file):
 
-● shell  command="cd /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-…
+● shell  command="cd /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-…
 
 
 All behaviors confirmed. Let me run the existing test suite to make sure nothing
 regressed:
 
-● shell  command="cd /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-…
+● shell  command="cd /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-…
 
 
 Fixed!   

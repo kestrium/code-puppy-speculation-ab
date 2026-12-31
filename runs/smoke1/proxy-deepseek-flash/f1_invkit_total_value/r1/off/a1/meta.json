@@ -1,8 +1,8 @@
 {
  "arm": "off",
  "model": "proxy-deepseek-flash",
- "cwd": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit",
- "prompt_file": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/proxy-deepseek-flash/f1_invkit_total_value/r1/off/a1/prompt.txt",
+ "cwd": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit",
+ "prompt_file": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/proxy-deepseek-flash/f1_invkit_total_value/r1/off/a1/prompt.txt",
  "start_utc": "2026-10-10T02:07:14.731388",
  "end_utc": "2026-10-10T02:07:33.081094",
  "wall_s": 18.35,
@@ -11,7 +11,7 @@
  "exit_code": 0,
  "timed_out": false,
  "cmd": [
-  "/Users/tinyr/rig/tools/bin/code-puppy",
+  "/Users/user/rig/tools/bin/code-puppy",
   "-p",
   "<prompt>",
   "-m",
@@ -19,7 +19,7 @@
   "--yolo",
   "true",
   "--usage-file",
-  "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/proxy-deepseek-flash/f1_invkit_total_value/r1/off/a1/usage.json"
+  "/Users/user/rig/work/cp-spec-ab/runs/smoke1/proxy-deepseek-flash/f1_invkit_total_value/r1/off/a1/usage.json"
  ],
  "start_epoch": 1791598034.731392,
  "end_epoch": 1791598053.081876,

@@ -93,7 +93,7 @@
    "t_s": 1.6026,
    "duration_ms": 41.7,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/_winconsole.py', line_number=65, line_cont"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/_winconsole.py', line_number=65, line_cont"
   },
   {
    "tool": "shell",
@@ -114,7 +114,7 @@
    "t_s": 2.8397,
    "duration_ms": 2.2,
    "error_like": true,
-   "result_head": "matches=[] error=\"Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py' is not a directory\" truncated=False"
+   "result_head": "matches=[] error=\"Error: '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py' is not a directory\" truncated=False"
   },
   {
    "tool": "grep",

@@ -236,7 +236,7 @@
    "t_s": 1.2731,
    "duration_ms": 51.0,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click (recursive=True)\\n__init__.py (3.1 KB)\\n_com"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click (recursive=True)\\n__init__.py (3.1 KB)\\n_com"
   },
   {
    "tool": "grep",
@@ -249,7 +249,7 @@
    "t_s": 1.3351,
    "duration_ms": 24.3,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py', line_number=516, line_content='"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py', line_number=516, line_content='"
   },
   {
    "tool": "run_code",
@@ -262,7 +262,7 @@
    "t_s": 1.3419,
    "duration_ms": 0.8,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': \"DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click (recursive=True)\\"
+   "result_head": "ToolReturn(return_value={'output': \"DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click (recursive=True)\\"
   },
   {
    "tool": "read_file",
@@ -301,7 +301,7 @@
    "t_s": 3.8491,
    "duration_ms": 38.4,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py', line_number=463, line_content='"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py', line_number=463, line_content='"
   },
   {
    "tool": "run_code",
@@ -457,7 +457,7 @@
    "t_s": 13.2558,
    "duration_ms": 27.0,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click (recursive=True)\\nCHANGES.rst (45.7 KB)\\nCODE_OF_CONDU"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click (recursive=True)\\nCHANGES.rst (45.7 KB)\\nCODE_OF_CONDU"
   },
   {
    "tool": "run_code",
@@ -470,7 +470,7 @@
    "t_s": 13.2997,
    "duration_ms": 0.8,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': 'DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click (recursive=True)\\nCHANGES.r"
+   "result_head": "ToolReturn(return_value={'output': 'DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click (recursive=True)\\nCHANGES.r"
   },
   {
    "tool": "run_code",
@@ -496,7 +496,7 @@
    "t_s": 16.6664,
    "duration_ms": 36.0,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py', line_number=539, line_content='"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py', line_number=539, line_content='"
   },
   {
    "tool": "run_code",
@@ -509,7 +509,7 @@
    "t_s": 16.6889,
    "duration_ms": 0.8,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py"
+   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py"
   },
   {
    "tool": "read_file",
@@ -587,7 +587,7 @@
    "t_s": 22.9855,
    "duration_ms": 123.2,
    "error_like": false,
-   "result_head": "success=True command='python -c \"import click; print(click.__file__, click.__version__)\"' error='' stdout='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/pr"
+   "result_head": "success=True command='python -c \"import click; print(click.__file__, click.__version__)\"' error='' stdout='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/pr"
   },
   {
    "tool": "shell",
@@ -613,7 +613,7 @@
    "t_s": 23.1331,
    "duration_ms": 140.3,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/__init__.py 8.1.7 \\n./src/click/type"
+   "result_head": "ToolReturn(return_value={'output': '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/__init__.py 8.1.7 \\n./src/click/type"
   },
   {
    "tool": "shell",
@@ -652,7 +652,7 @@
    "t_s": 28.3352,
    "duration_ms": 3.4,
    "error_like": true,
-   "result_head": "matches=[] error=\"Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/CHANGES.rst' is not a directory\" truncated=False"
+   "result_head": "matches=[] error=\"Error: '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/CHANGES.rst' is not a directory\" truncated=False"
   },
   {
    "tool": "grep",
@@ -665,7 +665,7 @@
    "t_s": 28.4557,
    "duration_ms": 42.0,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/formatting.py', line_number=111, line_cont"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/formatting.py', line_number=111, line_cont"
   },
   {
    "tool": "run_code",
@@ -678,7 +678,7 @@
    "t_s": 28.546,
    "duration_ms": 1.1,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': '[]\\n/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/formatting.py 111 width clamped "
+   "result_head": "ToolReturn(return_value={'output': '[]\\n/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/formatting.py 111 width clamped "
   },
   {
    "tool": "shell",
@@ -730,7 +730,7 @@
    "t_s": 34.7092,
    "duration_ms": 40.9,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py', line_number=427, line_content='"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py', line_number=427, line_content='"
   },
   {
    "tool": "run_code",
@@ -743,7 +743,7 @@
    "t_s": 34.7901,
    "duration_ms": 1.2,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py 427 min_open: bool = False,"
+   "result_head": "ToolReturn(return_value={'output': '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/types.py 427 min_open: bool = False,"
   },
   {
    "tool": "shell",

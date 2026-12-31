@@ -96,7 +96,7 @@ of the project repo), B) in smoke1 an agent walked up from its working copy and 
 test and reference patch, C) code-mode tool-retry exhaustion was classified as infra and would
 have been retried away. smoke1 (`runs/smoke1`) is kept as evidence and is not used.
 
-## 4. Deviations and things the manager should know
+## 4. Deviations and notes
 
 - A. Scratch location. The brief says work only in the project directory. Per-run HOMEs and
   working copies now live in `$TMPDIR/pupbench/` and are deleted when the worker ends: inside

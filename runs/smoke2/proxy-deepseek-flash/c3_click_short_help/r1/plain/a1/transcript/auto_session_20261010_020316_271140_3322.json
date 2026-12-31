@@ -979,7 +979,7 @@
         {
           "tool_name": "run_code",
           "content": {
-            "output": "/Users/tinyr/rig/work/cp-spec-ab/.venv/bin/python3: No module named pip\nImportError while loading conftest '/private/var/folders/g9/9ks853wj0p3gsrlj5xcw9c7r0000gn/T/pupbench/smoke2/proxy-deepseek-flash/work/click/tests/conftest.py'.\ntests/conftest.py:3: in <module>\n    from click.testing import CliRunner\nE   ModuleNotFoundError: No module named 'click'\n"
+            "output": "/Users/user/rig/work/cp-spec-ab/.venv/bin/python3: No module named pip\nImportError while loading conftest '/private/var/folders/g9/9ks853wj0p3gsrlj5xcw9c7r0000gn/T/pupbench/smoke2/proxy-deepseek-flash/work/click/tests/conftest.py'.\ntests/conftest.py:3: in <module>\n    from click.testing import CliRunner\nE   ModuleNotFoundError: No module named 'click'\n"
           },
           "tool_call_id": "call_00_pBnn9Pi0mHWqBXqe0iR05841",
           "tool_kind": null,
@@ -1009,7 +1009,7 @@
                   "success": true,
                   "command": "python3 -m pip install -e . --no-build-isolation -q 2>&1 | tail -5; python3 -m pytest tests/test_utils.py -k make_default_short_help -q 2>&1 | tail -30",
                   "error": "",
-                  "stdout": "/Users/tinyr/rig/work/cp-spec-ab/.venv/bin/python3: No module named pip\nImportError while loading conftest '/private/var/folders/g9/9ks853wj0p3gsrlj5xcw9c7r0000gn/T/pupbench/smoke2/proxy-deepseek-flash/work/click/tests/conftest.py'.\ntests/conftest.py:3: in <module>\n    from click.testing import CliRunner\nE   ModuleNotFoundError: No module named 'click'",
+                  "stdout": "/Users/user/rig/work/cp-spec-ab/.venv/bin/python3: No module named pip\nImportError while loading conftest '/private/var/folders/g9/9ks853wj0p3gsrlj5xcw9c7r0000gn/T/pupbench/smoke2/proxy-deepseek-flash/work/click/tests/conftest.py'.\ntests/conftest.py:3: in <module>\n    from click.testing import CliRunner\nE   ModuleNotFoundError: No module named 'click'",
                   "stderr": "",
                   "exit_code": 0,
                   "execution_time": 0.21036887168884277,

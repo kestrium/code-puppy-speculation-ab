@@ -70,7 +70,7 @@
    "t_s": 7.5881,
    "duration_ms": 2.8,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click (recursive=False)\\n.editorconfig (217 B)\\n.gitignore (157 B)\\n.pre-commit-config.y"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click (recursive=False)\\n.editorconfig (217 B)\\n.gitignore (157 B)\\n.pre-commit-config.y"
   },
   {
    "tool": "list_files",
@@ -83,7 +83,7 @@
    "t_s": 13.8709,
    "duration_ms": 30.9,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src (recursive=True)\\nclick/\\n  __init__.py (3.1 KB)\\n  _compat.py (18.3 KB)\\n  _t"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click/src (recursive=True)\\nclick/\\n  __init__.py (3.1 KB)\\n  _compat.py (18.3 KB)\\n  _t"
   },
   {
    "tool": "read_file",
@@ -106,7 +106,7 @@
    "t_s": 20.3787,
    "duration_ms": 3.3,
    "error_like": true,
-   "result_head": "matches=[] error=\"Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py' is not a directory\" truncated=False"
+   "result_head": "matches=[] error=\"Error: '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py' is not a directory\" truncated=False"
   },
   {
    "tool": "read_file",
@@ -122,7 +122,7 @@
    "t_s": 20.4348,
    "duration_ms": 41.8,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', line_number=56, line_content='def make_default_short_help(h"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', line_number=56, line_content='def make_default_short_help(h"
   }
  ],
  "runs": [

@@ -73,7 +73,7 @@
    "t_s": 1.4649,
    "duration_ms": 46.7,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', line_number=128, line_content='class MissingParameter("
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', line_number=128, line_content='class MissingParameter("
   },
   {
    "tool": "grep",
@@ -86,7 +86,7 @@
    "t_s": 1.5122,
    "duration_ms": 30.0,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', line_number=56, line_content='def make_default_short_help(h"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/utils.py', line_number=56, line_content='def make_default_short_help(h"
   },
   {
    "tool": "run_code",
@@ -99,7 +99,7 @@
    "t_s": 1.5177,
    "duration_ms": 1.0,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', 'line_number': 128, "
+   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', 'line_number': 128, "
   },
   {
    "tool": "read_file",

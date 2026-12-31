@@ -120,7 +120,7 @@
    "t_s": 2.5754,
    "duration_ms": 35.4,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=99, line_content='%(complete_var)s=b"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=99, line_content='%(complete_var)s=b"
   },
   {
    "tool": "run_code",
@@ -128,7 +128,7 @@
    "t_s": 2.5764,
    "duration_ms": 83.3,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': '{\\'matches\\': [{\\'file_path\\': \\'/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py\\', \\'line_n"
+   "result_head": "ToolReturn(return_value={'output': '{\\'matches\\': [{\\'file_path\\': \\'/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py\\', \\'line_n"
   },
   {
    "tool": "run_code",
@@ -276,7 +276,7 @@
    "t_s": 11.4866,
    "duration_ms": 37.6,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=21, line_content='complete_var: str,"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=21, line_content='complete_var: str,"
   },
   {
    "tool": "run_code",
@@ -284,7 +284,7 @@
    "t_s": 11.4876,
    "duration_ms": 66.4,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': '{\\'matches\\': [{\\'file_path\\': \\'/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py\\', \\'line_n"
+   "result_head": "ToolReturn(return_value={'output': '{\\'matches\\': [{\\'file_path\\': \\'/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py\\', \\'line_n"
   },
   {
    "tool": "run_code",
@@ -302,7 +302,7 @@
    "t_s": 11.5315,
    "duration_ms": 23.4,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=1073, line_content='self._main_shell_completion("
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=1073, line_content='self._main_shell_completion("
   },
   {
    "tool": "run_code",
@@ -310,7 +310,7 @@
    "t_s": 11.5322,
    "duration_ms": 44.0,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', 'line_number': 1073, 'line"
+   "result_head": "ToolReturn(return_value={'output': \"{'matches': [{'file_path': '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', 'line_number': 1073, 'line"
   },
   {
    "tool": "run_code",

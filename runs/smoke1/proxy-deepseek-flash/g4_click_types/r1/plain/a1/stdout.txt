@@ -47,7 +47,7 @@ It overflowed to a handle. Let me read it via the handle.
 
 The whole file is in one JSON line. Let me use pathlib to read it directly.
 
-● run_code  code="import pathlib, re p = pathlib.Path("/Users/tinyr/rig/work/c…
+● run_code  code="import pathlib, re p = pathlib.Path("/Users/user/rig/work/c…
 
 
 All 18 non-ParamType classes inherit directly or indirectly (FuncParamType, etc.

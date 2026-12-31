@@ -393,7 +393,7 @@
    "t_s": 15.5915,
    "duration_ms": 161.2,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': \"/Users/tinyr/rig/work/cp-spec-ab/.venv/bin/python: No module named pip\\nImportError while loading conftest '/private/var/fol"
+   "result_head": "ToolReturn(return_value={'output': \"/Users/user/rig/work/cp-spec-ab/.venv/bin/python: No module named pip\\nImportError while loading conftest '/private/var/fol"
   },
   {
    "tool": "shell",

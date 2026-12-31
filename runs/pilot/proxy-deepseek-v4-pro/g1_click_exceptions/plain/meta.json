@@ -11,7 +11,7 @@
  "exit_code": 0,
  "timed_out": false,
  "cmd": [
-  "/Users/tinyr/rig/tools/bin/code-puppy",
+  "/Users/user/rig/tools/bin/code-puppy",
   "-p",
   "<prompt>",
   "-m",
@@ -19,7 +19,7 @@
   "--yolo",
   "true",
   "--usage-file",
-  "/Users/tinyr/rig/work/cp-spec-ab/runs/pilot/proxy-deepseek-v4-pro/g1_click_exceptions/plain/usage.json"
+  "/Users/user/rig/work/cp-spec-ab/runs/pilot/proxy-deepseek-v4-pro/g1_click_exceptions/plain/usage.json"
  ],
  "start_epoch": 1791596234.333787,
  "cp_version": "0.0.896",

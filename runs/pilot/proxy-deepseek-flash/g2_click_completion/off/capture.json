@@ -92,7 +92,7 @@
    "t_s": 1.4514,
    "duration_ms": 41.0,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=92, line_content='# Only Bash >= 4.4"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=92, line_content='# Only Bash >= 4.4"
   },
   {
    "tool": "shell",
@@ -152,7 +152,7 @@
    "t_s": 4.4147,
    "duration_ms": 41.1,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=21, line_content='complete_var: str,"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=21, line_content='complete_var: str,"
   },
   {
    "tool": "read_file",

@@ -78,7 +78,7 @@
    "t_s": 1.4684,
    "duration_ms": 56.6,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/CHANGES.rst', line_number=533, line_content='-   ``M"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/CHANGES.rst', line_number=533, line_content='-   ``M"
   },
   {
    "tool": "grep",
@@ -86,7 +86,7 @@
    "t_s": 1.4847,
    "duration_ms": 46.2,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/exceptions.py', line_number=47, line_conte"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/exceptions.py', line_number=47, line_conte"
   },
   {
    "tool": "grep",
@@ -104,7 +104,7 @@
    "t_s": 1.5424,
    "duration_ms": 29.8,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/exceptions.py', line_number=24, line_conte"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/exceptions.py', line_number=24, line_conte"
   },
   {
    "tool": "grep",
@@ -112,7 +112,7 @@
    "t_s": 1.5573,
    "duration_ms": 34.4,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/utils.py', line_number=56, line_content='d"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/utils.py', line_number=56, line_content='d"
   },
   {
    "tool": "grep",
@@ -125,7 +125,7 @@
    "t_s": 1.6051,
    "duration_ms": 28.3,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/testing.py', line_number=110, line_content"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/testing.py', line_number=110, line_content"
   },
   {
    "tool": "run_code",
@@ -138,7 +138,7 @@
    "t_s": 1.6113,
    "duration_ms": 1.4,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'matches': [{'file_path': '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/CHANGES.rst', 'line_number': 5"
+   "result_head": "ToolReturn(return_value={'matches': [{'file_path': '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/CHANGES.rst', 'line_number': 5"
   },
   {
    "tool": "read_file",
@@ -177,7 +177,7 @@
    "t_s": 4.0684,
    "duration_ms": 35.3,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/utils.py', line_number=56, line_content='d"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/utils.py', line_number=56, line_content='d"
   },
   {
    "tool": "run_code",
@@ -190,7 +190,7 @@
    "t_s": 4.2352,
    "duration_ms": 1.1,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': '{\\'matches\\': [{\\'file_path\\': \\'/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/uti"
+   "result_head": "ToolReturn(return_value={'output': '{\\'matches\\': [{\\'file_path\\': \\'/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/uti"
   }
  ],
  "runs": [

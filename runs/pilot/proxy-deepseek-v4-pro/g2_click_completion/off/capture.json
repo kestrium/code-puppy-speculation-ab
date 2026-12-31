@@ -142,7 +142,7 @@
    "t_s": 2.9832,
    "duration_ms": 48.6,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=99, line_content='%(complete_var)s=b"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=99, line_content='%(complete_var)s=b"
   },
   {
    "tool": "grep",
@@ -150,7 +150,7 @@
    "t_s": 2.9982,
    "duration_ms": 73.3,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/tests/test_shell_completion.py', line_number=17, line_content='comp = ShellCompl"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/tests/test_shell_completion.py', line_number=17, line_content='comp = ShellCompl"
   },
   {
    "tool": "read_file",
@@ -194,7 +194,7 @@
    "t_s": 10.6971,
    "duration_ms": 49.6,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=21, line_content='complete_var: str,"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=21, line_content='complete_var: str,"
   },
   {
    "tool": "grep",
@@ -202,7 +202,7 @@
    "t_s": 10.7169,
    "duration_ms": 72.5,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=1034, line_content='``\"_<prog_name>_COMPLETE\"`` "
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=1034, line_content='``\"_<prog_name>_COMPLETE\"`` "
   },
   {
    "tool": "read_file",
@@ -228,7 +228,7 @@
    "t_s": 17.3398,
    "duration_ms": 2.0,
    "error_like": true,
-   "result_head": "matches=[] error=\"Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py' is not a directory\" truncated=False"
+   "result_head": "matches=[] error=\"Error: '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py' is not a directory\" truncated=False"
   },
   {
    "tool": "grep",
@@ -241,7 +241,7 @@
    "t_s": 19.8303,
    "duration_ms": 41.9,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/testing.py', line_number=20, line_content='class EchoingStdin:', is_co"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/testing.py', line_number=20, line_content='class EchoingStdin:', is_co"
   },
   {
    "tool": "shell",

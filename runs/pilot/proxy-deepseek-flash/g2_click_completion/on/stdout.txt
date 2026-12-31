@@ -44,7 +44,7 @@ seems [2msrc[22m may have been re-bound or the tool result was spilled. Let me
 tool result handle, and also just read files via pathlib directly which is
 simpler.
 
-● run_code  code="from pathlib import Path base = Path("/Users/tinyr/rig/work/…
+● run_code  code="from pathlib import Path base = Path("/Users/user/rig/work/…
 
 
 Now let me read the files directly with pathlib and search for the answers.

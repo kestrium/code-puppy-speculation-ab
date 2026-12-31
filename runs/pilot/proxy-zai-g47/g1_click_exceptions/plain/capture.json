@@ -163,7 +163,7 @@
    "t_s": 14.3589,
    "duration_ms": 1.1,
    "error_like": true,
-   "result_head": "matches=[] error=\"Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py' is not a directory\" truncated=False"
+   "result_head": "matches=[] error=\"Error: '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py' is not a directory\" truncated=False"
   },
   {
    "tool": "run_code",
@@ -189,7 +189,7 @@
    "t_s": 20.8395,
    "duration_ms": 36.4,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=21, line_content='from .exceptions import Missin"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=21, line_content='from .exceptions import Missin"
   },
   {
    "tool": "grep",
@@ -215,7 +215,7 @@
    "t_s": 20.919,
    "duration_ms": 21.7,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', line_number=129, line_content='\"\"\"Raised if click requ"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/exceptions.py', line_number=129, line_content='\"\"\"Raised if click requ"
   },
   {
    "tool": "run_code",
@@ -241,7 +241,7 @@
    "t_s": 25.3068,
    "duration_ms": 28.3,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click (recursive=True)\\n__init__.py (3.1 KB)\\n_compat.py (18.3 KB)\\n_termui_im"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click (recursive=True)\\n__init__.py (3.1 KB)\\n_compat.py (18.3 KB)\\n_termui_im"
   },
   {
    "tool": "run_code",
@@ -267,7 +267,7 @@
    "t_s": 33.2447,
    "duration_ms": 24.8,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click (recursive=True)\\n__init__.py (3.1 KB)\\n_compat.py (18.3 KB)\\n_termui_im"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click (recursive=True)\\n__init__.py (3.1 KB)\\n_compat.py (18.3 KB)\\n_termui_im"
   },
   {
    "tool": "run_code",

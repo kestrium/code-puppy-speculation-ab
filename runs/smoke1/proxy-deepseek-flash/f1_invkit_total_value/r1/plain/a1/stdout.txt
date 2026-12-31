@@ -109,7 +109,7 @@ write the CSV differently.
 when used as an expression statement. Let me use pathlib via the mount path
 instead.
 
-● run_code  code="from pathlib import Path p = Path("/Users/tinyr/rig/work/cp-…
+● run_code  code="from pathlib import Path p = Path("/Users/user/rig/work/cp-…
 
 ● run_code  code="r2 = await shell(command="python3 -m invkit.cli sample.csv -…
 
@@ -134,7 +134,7 @@ used [2mItem.value[22m for the sum, keeping a single source of truth for line 
 
 Let me clean up the scratch file and confirm final state of both edited files.
 
-● run_code  code="import os os.remove("/Users/tinyr/rig/work/cp-spec-ab/runs/s…
+● run_code  code="import os os.remove("/Users/user/rig/work/cp-spec-ab/runs/s…
 
 ● read_file  file_path=invkit/store.py · start_line=null · num_lines=null
 

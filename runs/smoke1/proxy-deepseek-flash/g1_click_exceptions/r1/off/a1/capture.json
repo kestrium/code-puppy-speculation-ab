@@ -75,7 +75,7 @@
    "t_s": 1.2103,
    "duration_ms": 49.5,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click (recursive=True)\\nCHANGES.rst (45.7 KB)\\nCODE_OF_CONDU"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click (recursive=True)\\nCHANGES.rst (45.7 KB)\\nCODE_OF_CONDU"
   },
   {
    "tool": "grep",
@@ -83,7 +83,7 @@
    "t_s": 1.2362,
    "duration_ms": 79.5,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/exceptions.py', line_number=128, line_cont"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/exceptions.py', line_number=128, line_cont"
   },
   {
    "tool": "read_file",
@@ -106,7 +106,7 @@
    "t_s": 3.0777,
    "duration_ms": 3.0,
    "error_like": true,
-   "result_head": "matches=[] error=\"Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/core.py' is not a directory\" truncated=False"
+   "result_head": "matches=[] error=\"Error: '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/core.py' is not a directory\" truncated=False"
   },
   {
    "tool": "read_file",
@@ -122,7 +122,7 @@
    "t_s": 3.1419,
    "duration_ms": 41.7,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/utils.py', line_number=56, line_content='d"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click/src/click/utils.py', line_number=56, line_content='d"
   }
  ],
  "runs": [

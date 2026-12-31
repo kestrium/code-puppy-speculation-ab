@@ -146,7 +146,7 @@
    "t_s": 7.7412,
    "duration_ms": 36.6,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click (recursive=False)\\n.editorconfig (217 B)\\n.gitignore (157 B)\\n.pre-commit-config.y"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click (recursive=False)\\n.editorconfig (217 B)\\n.gitignore (157 B)\\n.pre-commit-config.y"
   },
   {
    "tool": "grep",
@@ -164,7 +164,7 @@
    "t_s": 20.5944,
    "duration_ms": 31.8,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=99, line_content='%(complete_var)s=b"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=99, line_content='%(complete_var)s=b"
   },
   {
    "tool": "grep",
@@ -172,7 +172,7 @@
    "t_s": 20.6083,
    "duration_ms": 52.2,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=24, line_content='\"\"\"Perform shell c"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=24, line_content='\"\"\"Perform shell c"
   },
   {
    "tool": "read_file",
@@ -203,7 +203,7 @@
    "t_s": 35.7132,
    "duration_ms": 1.9,
    "error_like": true,
-   "result_head": "matches=[] error=\"Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py' is not a directory\" truncated=False"
+   "result_head": "matches=[] error=\"Error: '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py' is not a directory\" truncated=False"
   },
   {
    "tool": "grep",
@@ -211,7 +211,7 @@
    "t_s": 35.7134,
    "duration_ms": 1.5,
    "error_like": true,
-   "result_head": "matches=[] error=\"Error: '/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py' is not a directory\" truncated=False"
+   "result_head": "matches=[] error=\"Error: '/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py' is not a directory\" truncated=False"
   },
   {
    "tool": "grep",
@@ -229,7 +229,7 @@
    "t_s": 43.3118,
    "duration_ms": 34.0,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=993, line_content='complete_var: t.Optional[str]"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=993, line_content='complete_var: t.Optional[str]"
   },
   {
    "tool": "grep",
@@ -237,7 +237,7 @@
    "t_s": 43.3264,
    "duration_ms": 60.0,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=242, line_content='.. versionchanged:: 4.0', is_"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=242, line_content='.. versionchanged:: 4.0', is_"
   },
   {
    "tool": "read_file",

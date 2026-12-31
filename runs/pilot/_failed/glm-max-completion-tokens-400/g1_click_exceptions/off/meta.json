@@ -9,7 +9,7 @@
  "exit_code": 0,
  "timed_out": false,
  "cmd": [
-  "/Users/tinyr/rig/tools/bin/code-puppy",
+  "/Users/user/rig/tools/bin/code-puppy",
   "-p",
   "<prompt>",
   "-m",
@@ -17,7 +17,7 @@
   "--yolo",
   "true",
   "--usage-file",
-  "/Users/tinyr/rig/work/cp-spec-ab/runs/pilot/proxy-zai-glm-4.7/g1_click_exceptions/off/usage.json"
+  "/Users/user/rig/work/cp-spec-ab/runs/pilot/proxy-zai-glm-4.7/g1_click_exceptions/off/usage.json"
  ],
  "start_epoch": 1791592577.4620512,
  "cp_version": "0.0.896"

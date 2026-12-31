@@ -83,7 +83,7 @@
         {
           "tool_name": "list_files",
           "content": {
-            "content": "DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit (recursive=True)\nREADME.md (190 B)\ninvkit/\n  __init__.py (270 B)\n  cli.py (870 B)\n  models.py (544 B)\n  parsing.py (1.4 KB)\n  pricing.py (1.3 KB)\n  report.py (1.1 KB)\n  store.py (1.5 KB)\ntests/\n  test_basic.py (1016 B)\n\nSummary: 2 directories, 9 files (8.2 KB total)",
+            "content": "DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit (recursive=True)\nREADME.md (190 B)\ninvkit/\n  __init__.py (270 B)\n  cli.py (870 B)\n  models.py (544 B)\n  parsing.py (1.4 KB)\n  pricing.py (1.3 KB)\n  report.py (1.1 KB)\n  store.py (1.5 KB)\ntests/\n  test_basic.py (1016 B)\n\nSummary: 2 directories, 9 files (8.2 KB total)",
             "error": null
           },
           "tool_call_id": "call_00_U1IBHvXPeqgAstgwgBaa7704",
@@ -98,49 +98,49 @@
           "content": {
             "matches": [
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/tests/test_basic.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/tests/test_basic.py",
                 "line_number": 32,
                 "line_content": "assert out[\"total\"] == 50.0 and out[\"discount\"] == 0.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
                 "line_number": 10,
                 "line_content": "def bulk_discount(quantity: int, unit_price: float) -> float:",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
                 "line_number": 21,
                 "line_content": "discount = 0.0",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
                 "line_number": 27,
                 "line_content": "line_discount = bulk_discount(qty, item.price)",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
                 "line_number": 28,
                 "line_content": "lines.append({\"sku\": sku, \"quantity\": qty, \"total\": line_total, \"discount\": line_discount})",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
                 "line_number": 30,
                 "line_content": "discount += line_discount",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
                 "line_number": 31,
                 "line_content": "taxable = round(subtotal - discount, 2)",
                 "is_context": false
               },
               {
-                "file_path": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
+                "file_path": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
                 "line_number": 36,
                 "line_content": "\"discount\": round(discount, 2),",
                 "is_context": false
@@ -285,7 +285,7 @@
           "tool_name": "replace_in_file",
           "content": {
             "success": true,
-            "path": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
+            "path": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/pricing.py",
             "message": "Replacements applied.",
             "changed": true
           },

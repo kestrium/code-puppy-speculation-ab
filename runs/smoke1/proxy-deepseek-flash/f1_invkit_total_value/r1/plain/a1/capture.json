@@ -120,7 +120,7 @@
    "t_s": 1.6144,
    "duration_ms": 27.5,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit (recursive=True)\\nREADME.md (190 B)\\ninvkit/\\n  __ini"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit (recursive=True)\\nREADME.md (190 B)\\ninvkit/\\n  __ini"
   },
   {
    "tool": "read_file",
@@ -133,7 +133,7 @@
    "t_s": 1.6164,
    "duration_ms": 1.0,
    "error_like": true,
-   "result_head": "content='File /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/inventory.py does not exist' num_tokens=0 error='File /Users"
+   "result_head": "content='File /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/inventory.py does not exist' num_tokens=0 error='File /Users"
   },
   {
    "tool": "read_file",
@@ -154,7 +154,7 @@
    "t_s": 1.6311,
    "duration_ms": 93.3,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': '{\\'content\\': \\'DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit (recursive"
+   "result_head": "ToolReturn(return_value={'output': '{\\'content\\': \\'DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit (recursive"
   },
   {
    "tool": "run_code",
@@ -297,7 +297,7 @@
    "t_s": 7.7682,
    "duration_ms": 6.1,
    "error_like": false,
-   "result_head": "{'success': True, 'path': '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/store.py', 'message': 'Replacements applied.', "
+   "result_head": "{'success': True, 'path': '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/store.py', 'message': 'Replacements applied.', "
   },
   {
    "tool": "replace_in_file",
@@ -310,7 +310,7 @@
    "t_s": 9.8645,
    "duration_ms": 5.5,
    "error_like": false,
-   "result_head": "{'success': True, 'path': '/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/cli.py', 'message': 'Replacements applied.', 'c"
+   "result_head": "{'success': True, 'path': '/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/invkit/invkit/cli.py', 'message': 'Replacements applied.', 'c"
   },
   {
    "tool": "run_code",

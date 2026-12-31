@@ -161,7 +161,7 @@
    "t_s": 9.3521,
    "duration_ms": 21.6,
    "error_like": true,
-   "result_head": "content='File /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/_bash_completion.py does not exist' num_tokens=0 error='File /Users/tinyr/rig/work/cp-"
+   "result_head": "content='File /Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/_bash_completion.py does not exist' num_tokens=0 error='File /Users/user/rig/work/cp-"
   },
   {
    "tool": "read_file",
@@ -177,7 +177,7 @@
    "t_s": 9.3734,
    "duration_ms": 41.6,
    "error_like": true,
-   "result_head": "content='File /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/completion.py does not exist' num_tokens=0 error='File /Users/tinyr/rig/work/cp-spec-a"
+   "result_head": "content='File /Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/completion.py does not exist' num_tokens=0 error='File /Users/user/rig/work/cp-spec-a"
   },
   {
    "tool": "read_file",
@@ -224,7 +224,7 @@
    "t_s": 16.2796,
    "duration_ms": 5.4,
    "error_like": true,
-   "result_head": "content='File /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/_bash_completion.py does not exist' num_tokens=0 error='File /Users/tinyr/rig/work/cp-"
+   "result_head": "content='File /Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/_bash_completion.py does not exist' num_tokens=0 error='File /Users/user/rig/work/cp-"
   },
   {
    "tool": "read_file",
@@ -245,7 +245,7 @@
    "t_s": 16.3188,
    "duration_ms": 2.5,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': '=== BASH COMPLETION ===\\nFile /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/_bash_completion.py does not exist"
+   "result_head": "ToolReturn(return_value={'output': '=== BASH COMPLETION ===\\nFile /Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/_bash_completion.py does not exist"
   },
   {
    "tool": "list_files",
@@ -263,7 +263,7 @@
    "t_s": 28.0812,
    "duration_ms": 27.9,
    "error_like": false,
-   "result_head": "content='DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click (recursive=True)\\n__init__.py (3.1 KB)\\n_compat.py (18.3 KB)\\n_termui_im"
+   "result_head": "content='DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click (recursive=True)\\n__init__.py (3.1 KB)\\n_compat.py (18.3 KB)\\n_termui_im"
   },
   {
    "tool": "run_code",
@@ -271,7 +271,7 @@
    "t_s": 28.0828,
    "duration_ms": 27.9,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': 'DIRECTORY LISTING: /Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click (recursive=True)\\n__init__.py (3.1 KB)\\n_comp"
+   "result_head": "ToolReturn(return_value={'output': 'DIRECTORY LISTING: /Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click (recursive=True)\\n__init__.py (3.1 KB)\\n_comp"
   },
   {
    "tool": "read_file",
@@ -367,7 +367,7 @@
    "t_s": 55.194,
    "duration_ms": 41.8,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=92, line_content='# Only Bash >= 4.4"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_completion.py', line_number=92, line_content='# Only Bash >= 4.4"
   },
   {
    "tool": "run_code",
@@ -375,7 +375,7 @@
    "t_s": 55.1953,
    "duration_ms": 54.9,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': 'bash version hits: {\\'matches\\': [{\\'file_path\\': \\'/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_comple"
+   "result_head": "ToolReturn(return_value={'output': 'bash version hits: {\\'matches\\': [{\\'file_path\\': \\'/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/shell_comple"
   },
   {
    "tool": "read_file",
@@ -432,7 +432,7 @@
    "t_s": 70.6276,
    "duration_ms": 35.6,
    "error_like": false,
-   "result_head": "matches=[MatchInfo(file_path='/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=993, line_content='complete_var: t.Optional[str]"
+   "result_head": "matches=[MatchInfo(file_path='/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py', line_number=993, line_content='complete_var: t.Optional[str]"
   },
   {
    "tool": "run_code",
@@ -440,7 +440,7 @@
    "t_s": 70.6291,
    "duration_ms": 44.0,
    "error_like": false,
-   "result_head": "ToolReturn(return_value={'output': 'comp var hits: {\\'matches\\': [{\\'file_path\\': \\'/Users/tinyr/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py\\', \\'lin"
+   "result_head": "ToolReturn(return_value={'output': 'comp var hits: {\\'matches\\': [{\\'file_path\\': \\'/Users/user/rig/work/cp-spec-ab/runs/repos/click/src/click/core.py\\', \\'lin"
   },
   {
    "tool": "read_file",

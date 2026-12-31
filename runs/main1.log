@@ -428,12 +428,12 @@
 2026-10-10T22:10:31 proxy-deepseek-v4-pro r3_rich_loop r3 off a1 wall=19.57 correct=True $0.006345 valid=True 
 2026-10-10T22:10:31 proxy-deepseek-v4-pro block 34/60 r4_rich_progress r1 order=['off', 'on', 'plain']
                                                                                                                                                                                                                                                                                                                                                                                                                                                                   Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -446,12 +446,12 @@
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -464,12 +464,12 @@ Traceback (most recent call last):
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -482,12 +482,12 @@ Traceback (most recent call last):
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -500,12 +500,12 @@ Traceback (most recent call last):
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -518,12 +518,12 @@ Traceback (most recent call last):
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -536,12 +536,12 @@ Traceback (most recent call last):
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -554,12 +554,12 @@ Traceback (most recent call last):
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -572,12 +572,12 @@ Traceback (most recent call last):
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -590,12 +590,12 @@ Traceback (most recent call last):
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -608,12 +608,12 @@ Traceback (most recent call last):
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -626,12 +626,12 @@ Traceback (most recent call last):
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -644,12 +644,12 @@ Traceback (most recent call last):
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Traceback (most recent call last):
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 285, in <module>
     main()
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 269, in main
     recs = load_records(batch_dir / "records.jsonl")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/tinyr/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
+  File "/home/user/rig/work/cp-spec-ab/scripts/run_matrix.py", line 58, in load_records
     recs.append(json.loads(line))
                 ^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
@@ -667,7 +667,7 @@ json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-10-10T22:39:26 orphan finalized: runs/main1/proxy-deepseek-v4-pro/r3_rich_loop/r3/plain/a1
 2026-10-10T22:39:26 orphan finalized: runs/main1/proxy-deepseek-v4-pro/r4_rich_progress/r1/off/a1
 2026-10-10T22:39:26 orphan finalized: runs/main1/proxy-deepseek-v4-pro/r4_rich_progress/r1/on/a1
-2026-10-10T22:39:26 torn partial.json skipped (cell will re-run): /home/tinyr/rig/work/cp-spec-ab/runs/main1/proxy-deepseek-v4-pro/r4_rich_progress/r1/plain/a1
+2026-10-10T22:39:26 torn partial.json skipped (cell will re-run): /home/user/rig/work/cp-spec-ab/runs/main1/proxy-deepseek-v4-pro/r4_rich_progress/r1/plain/a1
 2026-10-10T22:39:26 orphan finalized: runs/main1/proxy-zai-g47/f1_invkit_total_value/r3/off/a1
 2026-10-10T22:39:26 orphan finalized: runs/main1/proxy-zai-g47/r2_rich_console/r2/on/a1
 2026-10-10T22:39:26 batch main1: 180 blocks x 3 arms, 322 records present, seed 20261010, allow_battery=False

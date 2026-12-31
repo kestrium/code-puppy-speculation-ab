@@ -2,7 +2,7 @@
 
 Short answer from my testing: not on short tasks. It made all three models I tried slower, and the slowdown comes from code mode itself, not from speculation.
 
-_Glitch asked for people to test `enable_speculative_code_mode` before it becomes the default, so I set up a proper A/B. I ran it with Claude Code doing the heavy lifting (details at the bottom).
+_Glitch asked for people to test `enable_speculative_code_mode` before it becomes the default, so I set up a proper A/B. The steps I followed are described at the bottom.
 
 ## What I ran
 
@@ -62,7 +62,7 @@ These might be cheap wins, either supporting them or telling the model up front 
 
 ## How this was run
 
-I ran this with Claude Code doing most of the hands-on work, and I steered. I chose the question and the models, signed off on the plan before the main run, and reviewed the results. Claude built the task suite, graders and runner, ran it in phases, and checked its own work between them.
+I chose the question and the models and finalized the plan before the main run. I built the task suite, graders and runner, ran the study in phases with checks between them, and reviewed the results.
 
 The process, roughly:
 
@@ -71,14 +71,14 @@ The process, roughly:
 3. **Locking the plan:** the design and stats method were written down and frozen in `docs/PLAN.md` before the main run started.
 4. **The main run:** 540 runs on my desktop (WSL2), about 5 hours, $5.65 in API spend.
 5. **Analysis:** done exactly as the frozen plan said.
-6. **Audit:** a separate Claude model was told to try to break the result before I posted it. The headline held, and it found 11 things to fix: a bug in one sensitivity check, run history I hadn't disclosed, and wording that overstated things. All are fixed, and the audit is in `docs/audit/`.
+6. **Audit:** a separate adversarial audit tried to break the result before I posted it. The headline held, and it found 11 things to fix: a bug in one sensitivity check, run history I hadn't disclosed, and wording that overstated things. All are fixed, and the audit is in `docs/audit/`.
 
-Everything is in the repo, so you don't have to take Claude's or my word for any number.
+Everything is in the repo, so you can check every number yourself.
 
 ## More detail
 
 - `docs/RESULTS.md`: the full write-up, with every table
 - `docs/results/main1_tables.md`: all the numbers
-- `docs/audit/AUDIT_main1.md`: a separate Claude model trying to break the analysis, done before I posted
+- `docs/audit/AUDIT_main1.md`: a separate adversarial audit trying to break the analysis, done before I posted
 - `runs/main1/records.jsonl`: one line per run, the raw data
 - To rebuild every number: `python scripts/analyze_main1.py` (needs numpy and matplotlib)

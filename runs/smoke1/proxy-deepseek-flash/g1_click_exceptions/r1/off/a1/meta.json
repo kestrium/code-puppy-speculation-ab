@@ -1,8 +1,8 @@
 {
  "arm": "off",
  "model": "proxy-deepseek-flash",
- "cwd": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click",
- "prompt_file": "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/proxy-deepseek-flash/g1_click_exceptions/r1/off/a1/prompt.txt",
+ "cwd": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/_work/proxy-deepseek-flash/click",
+ "prompt_file": "/Users/user/rig/work/cp-spec-ab/runs/smoke1/proxy-deepseek-flash/g1_click_exceptions/r1/off/a1/prompt.txt",
  "start_utc": "2026-10-10T02:08:23.515547",
  "end_utc": "2026-10-10T02:08:32.346397",
  "wall_s": 8.831,
@@ -11,7 +11,7 @@
  "exit_code": 0,
  "timed_out": false,
  "cmd": [
-  "/Users/tinyr/rig/tools/bin/code-puppy",
+  "/Users/user/rig/tools/bin/code-puppy",
   "-p",
   "<prompt>",
   "-m",
@@ -19,7 +19,7 @@
   "--yolo",
   "true",
   "--usage-file",
-  "/Users/tinyr/rig/work/cp-spec-ab/runs/smoke1/proxy-deepseek-flash/g1_click_exceptions/r1/off/a1/usage.json"
+  "/Users/user/rig/work/cp-spec-ab/runs/smoke1/proxy-deepseek-flash/g1_click_exceptions/r1/off/a1/usage.json"
  ],
  "start_epoch": 1791598103.515551,
  "end_epoch": 1791598112.34723,
